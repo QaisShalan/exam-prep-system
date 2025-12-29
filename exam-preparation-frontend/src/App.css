@@ -1,0 +1,477 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.app.dark {
+  --bg-main: linear-gradient(135deg, #020617, #0f172a);
+  --bg-card: #0f172a;
+  --text-main: #ffffff;
+  --text-muted: #94a3b8;
+  --accent: #6F2036; 
+  --border: #1e293b;
+  --item-bg: rgba(255, 255, 255, 0.08);
+  --badge-bg: #6F2036;
+  --input-bg: #1e293b;
+}
+
+.app.light {
+  --bg-main: linear-gradient(135deg, #f8fafc, #e2e8f0);
+  --bg-card: #ffffff;
+  --text-main: #020617;
+  --text-muted: #475569;
+  --accent: #6F2036; 
+  --border: #cbd5e1;
+  --item-bg: #f1f5f9;
+  --badge-bg: #6F2036;
+  --input-bg: #ffffff;
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e1e2f, #0f172a);
+}
+
+.auth-card {
+  width: 360px;
+  padding: 30px;
+  background: white;
+  border-radius: 14px;
+  text-align: center;
+  animation: fadeUp 0.6s ease forwards;
+}
+
+.auth-card h2 {
+  margin-bottom: 20px;
+  color: var(--accent);
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  color: #333; 
+}
+
+.auth-card button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: var(--accent);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.auth-error {
+  color: #6F2036;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.auth-switch {
+  margin-top: 14px;
+  font-size: 14px;
+  color: #444;
+}
+
+.auth-switch span {
+  color: var(--accent);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.ai-welcome-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 80px;
+  background: var(--bg-main);
+  color: white;
+  position: relative;
+}
+
+.ai-content {
+  max-width: 520px;
+  animation: fadeUp 0.8s ease forwards;
+}
+
+.ai-content h1 {
+  font-size: 44px;
+  margin-bottom: 20px;
+}
+
+.ai-content span {
+  color: var(--accent);
+}
+
+.ai-content p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.sub-text {
+  margin-top: 10px;
+  color: var(--accent) !important; 
+  font-weight: 500;
+}
+
+.ai-buttons {
+  display: flex;
+  gap: 16px;
+  margin-top: 30px;
+}
+
+.primary-btn,
+.secondary-btn {
+  padding: 12px 22px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.primary-btn {
+  background: var(--accent);
+  color: white;
+  border: none;
+}
+
+.primary-btn:hover {
+  filter: brightness(1.2);
+}
+
+.secondary-btn {
+  background: transparent;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+}
+
+.secondary-btn:hover {
+  background: var(--accent);
+  color: white;
+}
+
+.ai-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.ai-image img {
+  width: 100%;
+  max-width: 520px;
+  animation: float 4s ease-in-out infinite;
+}
+
+.logout-btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: var(--accent);
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.app,
+.auth-page,
+.ai-welcome-page,
+.upload-page,
+.auth-card,
+.upload-card,
+input,
+textarea,
+button,
+select {
+  transition: all 0.35s ease;
+}
+
+.auth-page,
+.ai-welcome-page,
+.upload-page {
+  background: var(--bg-main);
+  color: var(--text-main);
+}
+
+.upload-card {
+  background: var(--bg-card);
+  color: var(--text-main);
+}
+
+.theme-toggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: transparent;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.theme-toggle:hover {
+  background: var(--accent);
+  color: white;
+}
+
+.upload-page {
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.upload-card {
+  max-width: 900px;
+  margin: auto;
+  padding: 26px;
+  border-radius: 14px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+}
+
+.upload-card h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 10px;
+  display: inline-block;
+  color: var(--text-main);
+}
+
+.upload-card h3 {
+  font-size: 16px;
+  margin: 20px 0 12px;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.upload-card input,
+.upload-card select,
+.upload-card textarea {
+  width: 100%;
+  padding: 11px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--item-bg);
+  color: var(--text-main);
+}
+
+.app.dark select option {
+  background: #0f172a;
+  color: white;
+}
+
+.upload-card textarea {
+  min-height: 120px;
+}
+
+.upload-btn {
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 6px;
+  transition: 0.2s;
+}
+
+.upload-btn.green {
+  background: #6F2036;
+  color: white;
+}
+
+.upload-btn.green:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: var(--accent);
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 16px;
+  font-weight: bold;
+}
+
+.course-management {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+  align-items: center;
+}
+
+.course-management input {
+  margin-bottom: 0;
+  padding: 8px 12px;
+  font-size: 14px;
+}
+
+.course-management .upload-btn {
+  margin-top: 0;
+  padding: 8px 16px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.course-selector-box {
+  margin-top: 10px;
+  padding: 12px;
+  background: rgba(111, 32, 54, 0.05); 
+  border-radius: 10px;
+  border: 1px dashed var(--accent);
+}
+
+.course-selector-box label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  font-size: 13px;
+  color: var(--accent);
+}
+
+.course-selector-box select {
+  margin-bottom: 0;
+  padding: 6px;
+  font-size: 14px;
+}
+
+.list-view {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.item-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px;
+  background: var(--item-bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.item-row span {
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+.item-row .actions {
+  display: flex;
+  gap: 8px;
+}
+
+.item-row .actions button, 
+.item-row .actions .view-link {
+  padding: 8px 12px;
+  font-size: 18px; 
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  transition: 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.item-row .actions button:not(.del), .view-link {
+  background: var(--accent);
+  color: white !important;
+}
+
+.item-row .actions .del {
+  background: #6F2036;
+  color: white;
+}
+
+.item-row .actions button:hover {
+  filter: brightness(1.2);
+  transform: scale(1.05);
+}
+
+.exam-table {
+  width: 100%;
+  margin-top: 15px;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.exam-table thead {
+  background: var(--accent);
+}
+
+.exam-table th {
+  text-align: left;
+  padding: 14px;
+  font-size: 14px;
+  color: white;
+}
+
+.exam-table td {
+  padding: 14px;
+  font-size: 14px;
+  border-top: 1px solid var(--border);
+  color: var(--text-main);
+}
+
+.exam-table tr:hover {
+  background: rgba(111, 32, 54, 0.05);
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.ai-assistant-header h3 {
+  color: var(--text-main);
+  margin-bottom: 5px;
+}
+
+.ai-output-box {
+  margin-top: 15px;
+  box-shadow: inset 0 2px 10px rgba(0,0,0,0.2);
+  white-space: pre-wrap;
+  overflow-y: auto;
+}
+
+.ai-action-buttons .secondary-btn {
+  border: 1px solid var(--border);
+  transition: all 0.3s ease;
+}
+
+.ai-action-buttons .secondary-btn:hover {
+  background: var(--primary-color);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.light .ai-output-box {
+  background: #ffffff;
+  border: 1px solid #ddd;
+  box-shadow: inset 0 2px 5px rgba(0,0,0,0.05);
+}
